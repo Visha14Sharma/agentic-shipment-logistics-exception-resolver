@@ -19,9 +19,14 @@ I work in logistics data analytics, where exception handling (stuck shipments, f
 
 ## Tech Stack
 
+## Tech Stack
+
 - **Agent & RAG:** LangGraph, LangChain, FAISS, HuggingFace Embeddings
-- **LLMs:** Groq (`openai/gpt-oss-120b`) for fast inference, Ollama (Mistral) for local/offline runs
+- **LLMs:** 
+  - **Ollama (Mistral)** — Used locally/offline to run the full evaluation without API rate limits
+  - **Groq (`openai/gpt-oss-120b`)** — Used initially for fast inference (switched to local Ollama for bulk evaluation due to token/rate limits)
 - **Language:** Python
+
 
 ## Results
 
