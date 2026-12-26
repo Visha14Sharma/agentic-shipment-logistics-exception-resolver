@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secret keys / API tokens
+.env
+
+# Generated FAISS index (jo code se dubara ban sakta hai)
+faiss_index/
+data/faiss_index/
+
+# Optional: agar result logs nahi bhejne hain
+data/eval_results.csv

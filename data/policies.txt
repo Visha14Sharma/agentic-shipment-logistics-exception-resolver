@@ -1,0 +1,142 @@
+SOP 01 — Incomplete Delivery Address
+Category: address_issue
+Condition: The shipment has a valid pincode, but the street name, house number, or landmark is missing from the delivery address.
+Action: Send an SMS or WhatsApp message to the customer requesting the complete delivery address. Wait for 48 hours for a response.
+Escalation: If no response is received within 48 hours, place the shipment on hold at the nearest depot and attempt to contact the customer by phone.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SOP 02 — Incorrect Pincode
+Category: address_issue
+Condition: The shipment delivery address contains a missing or invalid pincode, or the pincode does not match the entered city.
+Action: Send an address verification message to the customer and request the correct pincode along with the complete delivery address.
+Escalation: If the corrected address is not received within 24 hours, place the shipment on hold and request confirmation from the sender.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 03 — Address Verification Failed
+Category: address_issue
+Condition: The delivery agent reaches the reported location, but the house number or landmark does not match, and the customer has not confirmed the correct address.
+Action: Contact the customer through phone and SMS to verify the exact delivery location. Keep the shipment temporarily on hold.
+Escalation: If the customer cannot be contacted, return the shipment to the local depot and notify the operations team.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SOP 04 — Non-Serviceable Delivery Area
+Category: address_issue
+Condition: The customer's corrected delivery address is available, but the destination pincode is outside the Air Express serviceable area.
+Action: Inform the customer that delivery is unavailable at the updated address and request an alternative serviceable delivery address.
+Escalation: If no alternative address is received within 24 hours, escalate the shipment for Return to Origin (RTO) processing.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 05 — Customer Not Available
+Category: failed_delivery
+Condition: The delivery agent reaches the valid delivery address, but the customer is not available to receive the shipment.
+Action: Reschedule the delivery attempt for the next business day and notify the customer about the expected delivery window through SMS.
+Escalation: After 3 consecutive failed delivery attempts, contact the customer for confirmation or offer an authorized pickup location.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SOP 06 — Premises Locked
+Category: failed_delivery
+Condition: The delivery agent reaches the destination address, but the premises are locked and the customer does not respond to phone calls.
+Action: Record the failed delivery attempt and send an SMS to the customer with information about the next delivery attempt.
+Escalation: After 2 consecutive locked-premises attempts, place the shipment on hold at the depot and request customer confirmation.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SOP 07 — Customer Not Responding
+Category: failed_delivery
+Condition: The delivery agent is present at the valid delivery location, but the customer is not answering calls and delivery instructions cannot be confirmed.
+Action: Send an SMS or WhatsApp message requesting delivery confirmation and schedule another delivery attempt for the next business day.
+Escalation: If the customer does not respond within 24 hours, escalate the shipment to the local delivery supervisor for review.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 08 — Delivery Refused
+Category: failed_delivery
+Condition: The customer is available at the delivery location but refuses to accept the shipment.
+Action: Record the reason for delivery refusal through the delivery agent and notify the customer that sender confirmation is required.
+Escalation: If the delivery decision is not confirmed within 24 hours, place the shipment on hold and request sender approval.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 09 — Delivery Date Exceeded
+Category: transit_delay
+Condition: The shipment is still in transit and its expected delivery date has been exceeded by 2 or more days.
+Action: Send a proactive delay notification to the customer and share a revised estimated delivery date based on the available tracking information.
+Escalation: If the shipment remains delayed for more than 5 days, escalate the case to the hub operations manager for priority review.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 10 — No Tracking Update
+Category: transit_delay
+Condition: The shipment is in transit, but no new tracking update has been received for more than 24 hours since its last recorded scan.
+Action: Verify the latest shipment scan status with the origin and destination hubs and request an update in the tracking system.
+Escalation: If no tracking update is available within 48 hours, create a shipment tracing request and escalate it to the operations team.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 11 — Weather or Traffic Delay
+Category: transit_delay
+Condition: The shipment is delayed due to heavy traffic, adverse weather conditions, or road disruptions along the transportation route.
+Action: Obtain a revised arrival estimate from the transportation team and notify the customer about the delay and updated delivery date.
+Escalation: If the delay exceeds 48 hours, escalate the case to the logistics manager to evaluate alternative routes or transportation options.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SOP 12 — Missed Transit Connection
+Category: transit_delay
+Condition: An Air Express shipment is delayed at the origin or intermediate hub because it missed its scheduled flight or transportation connection.
+Action: Confirm the next available flight or transportation connection with the operations team and prioritize the shipment for the next dispatch batch.
+Escalation: If the next available connection is also missed or the delay exceeds 48 hours, escalate the case to the hub manager.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 13 — Documentation Pending
+Category: held_shipment
+Condition: The Air Express shipment is on hold at a logistics hub because required shipping documents or customer documentation are incomplete.
+Action: Identify the missing documents and notify the sender or customer to submit the required documentation.
+Escalation: If the required documents are not received within 48 hours, escalate the shipment to the compliance team for review.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SOP 14 — Security Screening Hold
+Category: held_shipment
+Condition: The shipment is temporarily held at an airport or logistics hub for mandatory security screening.
+Action: Verify the current security screening status and inform the customer that the shipment is undergoing a verification process.
+Escalation: If the shipment remains on hold for more than 72 hours, escalate the case to the security operations team. Do not release the shipment without security clearance.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SOP 15 — Payment or COD Dispute
+Category: held_shipment
+Condition: The shipment is on hold because of a mismatch between the COD payment amount and order records, or because the customer has raised a payment dispute.
+Action: Verify the order details, invoice, and COD amount. Confirm the correct payment information with the customer and sender.
+Escalation: If the dispute remains unresolved, escalate the case to the finance team. Do not process payment corrections or refunds without human approval.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 16 — Hub Processing Hold
+Category: held_shipment
+Condition: The shipment is on hold at the destination or intermediate hub because of sorting backlogs, capacity issues, or operational processing delays.
+Action: Verify the current shipment status with the hub operations team and prioritize the shipment for the next available dispatch batch.
+Escalation: If the shipment remains on hold for more than 24 hours, escalate the case to the hub supervisor for priority clearance.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 17 — Shipment Missing During Transit
+Category: lost_shipment
+Condition: The shipment's last confirmed tracking scan is more than 72 hours old, and the shipment cannot be located at the origin, transit, or destination hub.
+Action: Create a shipment tracing request and verify the last scan location, transport manifest, and hub movement records.
+Escalation: If the shipment cannot be located, escalate the case to the central operations team for a formal lost shipment investigation.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 18 — Manifest Mismatch
+Category: lost_shipment
+Condition: The shipment tracking ID is listed in the transportation manifest, but the receiving hub has not physically received the shipment.
+Action: Verify the dispatch manifest, handover records, and shipment scanning details with the origin hub and transportation team.
+Escalation: If the physical shipment handover cannot be confirmed, escalate the case to the origin hub manager for investigation.
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+SOP 19 — Shipment Misrouted
+Category: lost_shipment
+Condition: The shipment has arrived at the wrong hub or destination location, and no movement record is available for its expected route.
+Action: Verify the current shipment location and create a rerouting request with the operations team to send the shipment to the correct destination.
+Escalation: If the shipment is not dispatched on the correct route within 48 hours, escalate the case to the central logistics team.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SOP 20 — Confirmed Lost Shipment
+Category: lost_shipment
+Condition: The operations investigation confirms that the shipment cannot be located and its status has been officially marked as lost.
+Action: Assign the lost status to the shipment and notify the sender or customer about the investigation outcome.
+Escalation: Forward any compensation, insurance claim, or refund request to the finance or claims team for human approv
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

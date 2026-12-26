@@ -1,0 +1,301 @@
+shipment_id,category,reason,delay_days,ground_truth_action
+SHP2000,held_shipment,The shipment is on hold for customs or security inspection.,1,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2001,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2002,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2003,address_issue,"The pincode is correct, but the street name or landmark does not match.",5,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2004,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2005,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,3,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2006,held_shipment,The shipment is on hold for customs or security inspection.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2007,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,2,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2008,failed_delivery,Three consecutive delivery attempts have failed.,6,Schedule the next delivery attempt for the next business day.
+SHP2009,failed_delivery,Three consecutive delivery attempts have failed.,1,Schedule the next delivery attempt for the next business day.
+SHP2010,address_issue,"The pincode is correct, but the street name or landmark does not match.",4,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2011,held_shipment,The shipment is on hold for customs or security inspection.,5,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2012,failed_delivery,Three consecutive delivery attempts have failed.,2,Schedule the next delivery attempt for the next business day.
+SHP2013,transit_delay,The shipment is delayed by 4 days due to hub congestion.,4,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2014,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,7,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2015,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2016,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2017,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,4,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2018,transit_delay,The shipment is delayed by 4 days due to hub congestion.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2019,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",4,Schedule the next delivery attempt for the next business day.
+SHP2020,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,2,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2021,failed_delivery,Three consecutive delivery attempts have failed.,2,Schedule the next delivery attempt for the next business day.
+SHP2022,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2023,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,7,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2024,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2025,failed_delivery,Three consecutive delivery attempts have failed.,7,Schedule the next delivery attempt for the next business day.
+SHP2026,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2027,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,6,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2028,held_shipment,The shipment is on hold for customs or security inspection.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2029,transit_delay,The shipment is delayed by 4 days due to hub congestion.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2030,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2031,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",6,Schedule the next delivery attempt for the next business day.
+SHP2032,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,1,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2033,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",5,Schedule the next delivery attempt for the next business day.
+SHP2034,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,3,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2035,failed_delivery,Three consecutive delivery attempts have failed.,4,Schedule the next delivery attempt for the next business day.
+SHP2036,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",5,Schedule the next delivery attempt for the next business day.
+SHP2037,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2038,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,7,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2039,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2040,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,7,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2041,address_issue,"The pincode is correct, but the street name or landmark does not match.",5,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2042,held_shipment,The shipment is on hold for customs or security inspection.,1,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2043,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,6,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2044,transit_delay,The shipment is delayed by 4 days due to hub congestion.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2045,failed_delivery,Three consecutive delivery attempts have failed.,4,Schedule the next delivery attempt for the next business day.
+SHP2046,failed_delivery,Three consecutive delivery attempts have failed.,7,Schedule the next delivery attempt for the next business day.
+SHP2047,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,7,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2048,held_shipment,The shipment is on hold for customs or security inspection.,7,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2049,transit_delay,The shipment is delayed by 4 days due to hub congestion.,4,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2050,address_issue,"The pincode is correct, but the street name or landmark does not match.",5,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2051,held_shipment,The shipment is on hold for customs or security inspection.,1,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2052,held_shipment,The shipment is on hold for customs or security inspection.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2053,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,2,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2054,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,1,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2055,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2056,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,2,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2057,held_shipment,The shipment is on hold for customs or security inspection.,4,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2058,failed_delivery,Three consecutive delivery attempts have failed.,2,Schedule the next delivery attempt for the next business day.
+SHP2059,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2060,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2061,failed_delivery,Three consecutive delivery attempts have failed.,4,Schedule the next delivery attempt for the next business day.
+SHP2062,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,1,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2063,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,1,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2064,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,2,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2065,address_issue,"The pincode is correct, but the street name or landmark does not match.",7,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2066,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2067,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",3,Schedule the next delivery attempt for the next business day.
+SHP2068,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2069,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2070,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,7,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2071,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,5,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2072,held_shipment,The shipment is on hold for customs or security inspection.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2073,transit_delay,The shipment is delayed by 4 days due to hub congestion.,7,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2074,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2075,failed_delivery,Three consecutive delivery attempts have failed.,6,Schedule the next delivery attempt for the next business day.
+SHP2076,held_shipment,The shipment is on hold for customs or security inspection.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2077,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,3,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2078,address_issue,"The pincode is correct, but the street name or landmark does not match.",4,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2079,address_issue,"The pincode is correct, but the street name or landmark does not match.",6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2080,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",1,Schedule the next delivery attempt for the next business day.
+SHP2081,held_shipment,The shipment is on hold for customs or security inspection.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2082,failed_delivery,Three consecutive delivery attempts have failed.,3,Schedule the next delivery attempt for the next business day.
+SHP2083,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,4,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2084,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",6,Schedule the next delivery attempt for the next business day.
+SHP2085,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2086,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",5,Schedule the next delivery attempt for the next business day.
+SHP2087,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,5,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2088,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2089,failed_delivery,Three consecutive delivery attempts have failed.,5,Schedule the next delivery attempt for the next business day.
+SHP2090,transit_delay,The shipment is delayed by 4 days due to hub congestion.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2091,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,4,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2092,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2093,failed_delivery,Three consecutive delivery attempts have failed.,7,Schedule the next delivery attempt for the next business day.
+SHP2094,transit_delay,The shipment is delayed by 4 days due to hub congestion.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2095,address_issue,"The pincode is correct, but the street name or landmark does not match.",3,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2096,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2097,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,1,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2098,failed_delivery,Three consecutive delivery attempts have failed.,6,Schedule the next delivery attempt for the next business day.
+SHP2099,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2100,transit_delay,The shipment is delayed by 4 days due to hub congestion.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2101,held_shipment,The shipment is on hold for customs or security inspection.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2102,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2103,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",1,Schedule the next delivery attempt for the next business day.
+SHP2104,address_issue,"The pincode is correct, but the street name or landmark does not match.",1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2105,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2106,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,4,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2107,transit_delay,The shipment is delayed by 4 days due to hub congestion.,2,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2108,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,3,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2109,held_shipment,The shipment is on hold for customs or security inspection.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2110,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,3,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2111,held_shipment,The shipment is on hold for customs or security inspection.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2112,transit_delay,The shipment is delayed by 4 days due to hub congestion.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2113,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2114,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2115,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,4,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2116,failed_delivery,Three consecutive delivery attempts have failed.,2,Schedule the next delivery attempt for the next business day.
+SHP2117,address_issue,"The pincode is correct, but the street name or landmark does not match.",6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2118,failed_delivery,Three consecutive delivery attempts have failed.,2,Schedule the next delivery attempt for the next business day.
+SHP2119,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2120,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",1,Schedule the next delivery attempt for the next business day.
+SHP2121,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,7,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2122,failed_delivery,Three consecutive delivery attempts have failed.,1,Schedule the next delivery attempt for the next business day.
+SHP2123,held_shipment,The shipment is on hold for customs or security inspection.,4,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2124,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,5,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2125,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2126,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",4,Schedule the next delivery attempt for the next business day.
+SHP2127,address_issue,"The pincode is correct, but the street name or landmark does not match.",6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2128,failed_delivery,Three consecutive delivery attempts have failed.,3,Schedule the next delivery attempt for the next business day.
+SHP2129,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2130,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,5,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2131,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,1,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2132,address_issue,"The pincode is correct, but the street name or landmark does not match.",3,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2133,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,3,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2134,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2135,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2136,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2137,address_issue,"The pincode is correct, but the street name or landmark does not match.",4,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2138,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,3,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2139,held_shipment,The shipment is on hold for customs or security inspection.,7,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2140,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2141,address_issue,"The pincode is correct, but the street name or landmark does not match.",1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2142,transit_delay,The shipment is delayed by 4 days due to hub congestion.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2143,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2144,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,4,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2145,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2146,failed_delivery,Three consecutive delivery attempts have failed.,1,Schedule the next delivery attempt for the next business day.
+SHP2147,held_shipment,The shipment is on hold for customs or security inspection.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2148,failed_delivery,Three consecutive delivery attempts have failed.,7,Schedule the next delivery attempt for the next business day.
+SHP2149,transit_delay,The shipment is delayed by 4 days due to hub congestion.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2150,failed_delivery,Three consecutive delivery attempts have failed.,5,Schedule the next delivery attempt for the next business day.
+SHP2151,failed_delivery,Three consecutive delivery attempts have failed.,2,Schedule the next delivery attempt for the next business day.
+SHP2152,address_issue,"The pincode is correct, but the street name or landmark does not match.",6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2153,address_issue,"The pincode is correct, but the street name or landmark does not match.",6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2154,transit_delay,The shipment is delayed by 4 days due to hub congestion.,3,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2155,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2156,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,6,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2157,address_issue,"The pincode is correct, but the street name or landmark does not match.",4,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2158,transit_delay,The shipment is delayed by 4 days due to hub congestion.,4,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2159,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2160,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,4,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2161,address_issue,"The pincode is correct, but the street name or landmark does not match.",6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2162,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,3,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2163,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,2,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2164,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,6,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2165,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,3,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2166,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",2,Schedule the next delivery attempt for the next business day.
+SHP2167,held_shipment,The shipment is on hold for customs or security inspection.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2168,failed_delivery,Three consecutive delivery attempts have failed.,1,Schedule the next delivery attempt for the next business day.
+SHP2169,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,5,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2170,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,3,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2171,failed_delivery,Three consecutive delivery attempts have failed.,5,Schedule the next delivery attempt for the next business day.
+SHP2172,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2173,failed_delivery,Three consecutive delivery attempts have failed.,3,Schedule the next delivery attempt for the next business day.
+SHP2174,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,1,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2175,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2176,transit_delay,The shipment is delayed by 4 days due to hub congestion.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2177,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2178,held_shipment,The shipment is on hold for customs or security inspection.,5,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2179,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2180,failed_delivery,Three consecutive delivery attempts have failed.,5,Schedule the next delivery attempt for the next business day.
+SHP2181,failed_delivery,Three consecutive delivery attempts have failed.,5,Schedule the next delivery attempt for the next business day.
+SHP2182,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,2,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2183,transit_delay,The shipment is delayed by 4 days due to hub congestion.,2,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2184,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2185,address_issue,"The pincode is correct, but the street name or landmark does not match.",6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2186,address_issue,"The pincode is correct, but the street name or landmark does not match.",1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2187,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,4,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2188,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",2,Schedule the next delivery attempt for the next business day.
+SHP2189,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,1,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2190,transit_delay,The shipment is delayed by 4 days due to hub congestion.,2,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2191,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",4,Schedule the next delivery attempt for the next business day.
+SHP2192,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,4,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2193,transit_delay,The shipment is delayed by 4 days due to hub congestion.,3,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2194,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2195,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,5,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2196,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,2,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2197,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2198,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2199,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2200,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2201,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,4,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2202,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,2,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2203,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2204,held_shipment,The shipment is on hold for customs or security inspection.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2205,transit_delay,The shipment is delayed by 4 days due to hub congestion.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2206,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,7,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2207,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,3,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2208,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,7,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2209,held_shipment,The shipment is on hold for customs or security inspection.,1,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2210,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,5,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2211,transit_delay,The shipment is delayed by 4 days due to hub congestion.,3,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2212,transit_delay,The shipment is delayed by 4 days due to hub congestion.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2213,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2214,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,7,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2215,address_issue,"The pincode is correct, but the street name or landmark does not match.",2,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2216,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",6,Schedule the next delivery attempt for the next business day.
+SHP2217,held_shipment,The shipment is on hold for customs or security inspection.,1,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2218,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,2,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2219,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,2,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2220,address_issue,"The pincode is correct, but the street name or landmark does not match.",6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2221,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,7,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2222,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",4,Schedule the next delivery attempt for the next business day.
+SHP2223,held_shipment,The shipment is on hold for customs or security inspection.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2224,address_issue,"The pincode is correct, but the street name or landmark does not match.",3,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2225,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2226,address_issue,"The pincode is correct, but the street name or landmark does not match.",2,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2227,transit_delay,The shipment is delayed by 4 days due to hub congestion.,4,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2228,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2229,held_shipment,The shipment is on hold for customs or security inspection.,7,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2230,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,2,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2231,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2232,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2233,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,5,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2234,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2235,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2236,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",7,Schedule the next delivery attempt for the next business day.
+SHP2237,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",6,Schedule the next delivery attempt for the next business day.
+SHP2238,failed_delivery,Three consecutive delivery attempts have failed.,1,Schedule the next delivery attempt for the next business day.
+SHP2239,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2240,held_shipment,The shipment is on hold for customs or security inspection.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2241,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,4,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2242,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2243,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2244,address_issue,"The pincode is correct, but the street name or landmark does not match.",5,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2245,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,7,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2246,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,2,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2247,address_issue,"The pincode is correct, but the street name or landmark does not match.",5,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2248,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",7,Schedule the next delivery attempt for the next business day.
+SHP2249,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,5,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2250,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,1,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2251,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2252,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,2,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2253,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2254,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,3,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2255,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2256,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2257,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,7,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2258,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",1,Schedule the next delivery attempt for the next business day.
+SHP2259,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2260,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",5,Schedule the next delivery attempt for the next business day.
+SHP2261,failed_delivery,Three consecutive delivery attempts have failed.,6,Schedule the next delivery attempt for the next business day.
+SHP2262,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",2,Schedule the next delivery attempt for the next business day.
+SHP2263,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2264,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",7,Schedule the next delivery attempt for the next business day.
+SHP2265,transit_delay,The shipment is delayed by 4 days due to hub congestion.,3,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2266,address_issue,"The pincode is correct, but the street name or landmark does not match.",1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2267,held_shipment,The shipment is on hold for customs or security inspection.,5,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2268,held_shipment,The shipment is on hold for customs or security inspection.,5,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2269,address_issue,"The pincode is correct, but the street name or landmark does not match.",7,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2270,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2271,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,6,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2272,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,5,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2273,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,5,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2274,failed_delivery,Three consecutive delivery attempts have failed.,5,Schedule the next delivery attempt for the next business day.
+SHP2275,transit_delay,The shipment is delayed by 4 days due to hub congestion.,3,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2276,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",3,Schedule the next delivery attempt for the next business day.
+SHP2277,failed_delivery,Three consecutive delivery attempts have failed.,7,Schedule the next delivery attempt for the next business day.
+SHP2278,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,3,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2279,lost_shipment,The shipment was misplaced at the hub due to an inventory mismatch.,3,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2280,failed_delivery,Three consecutive delivery attempts have failed.,6,Schedule the next delivery attempt for the next business day.
+SHP2281,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,1,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2282,failed_delivery,"The delivery attempt was made, but the customer was unavailable.",1,Schedule the next delivery attempt for the next business day.
+SHP2283,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,2,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2284,transit_delay,The shipment is delayed by 4 days due to hub congestion.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2285,address_issue,"The pincode is correct, but the street name or landmark does not match.",7,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2286,transit_delay,The shipment is delayed by 4 days due to hub congestion.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2287,address_issue,"The pincode is correct, but the street name or landmark does not match.",5,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2288,transit_delay,The shipment is delayed by 4 days due to hub congestion.,1,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2289,transit_delay,The shipment is delayed by 4 days due to hub congestion.,5,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2290,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2291,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,6,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2292,lost_shipment,The shipment has not been scanned for the last 5 days and cannot be tracked.,4,"Escalate the issue to the hub team for a physical search. If the shipment is not found within 72 hours, initiate the refund or replacement process for the customer."
+SHP2293,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,1,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2294,address_issue,The pincode is incorrect and belongs to a non-serviceable area.,6,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2295,held_shipment,The customer has disputed the Cash on Delivery (COD) amount.,3,"Provide a shipment status update. If there is a COD dispute, verify the payment details and release the shipment."
+SHP2296,address_issue,"The pincode is correct, but the street name or landmark does not match.",7,Send an SMS to the customer to confirm the address and wait for 48 hours.
+SHP2297,failed_delivery,Three consecutive delivery attempts have failed.,1,Schedule the next delivery attempt for the next business day.
+SHP2298,transit_delay,The shipment is delayed by 2 days due to traffic or bad weather.,4,Proactively send a delay notification SMS to the customer with the revised estimated delivery date.
+SHP2299,address_issue,"The pincode is correct, but the street name or landmark does not match.",3,Send an SMS to the customer to confirm the address and wait for 48 hours.
