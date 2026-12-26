@@ -19,8 +19,6 @@ I work in logistics data analytics, where exception handling (stuck shipments, f
 
 ## Tech Stack
 
-## Tech Stack
-
 - **Agent & RAG:** LangGraph, LangChain, FAISS, HuggingFace Embeddings
 - **LLMs:** 
   - **Ollama (Mistral)** — Used locally/offline to run the full evaluation without API rate limits
